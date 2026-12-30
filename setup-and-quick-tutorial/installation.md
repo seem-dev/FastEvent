@@ -12,7 +12,7 @@ Install the Plugin on [https://create.roblox.com/store/asset/108898361750634/Fas
 {% step %}
 ### Allowing Script Injection
 
-FastEvent generates script so you don't need to create them. To allow this, open Roblox Studio and open an Experience. Then follow these steps:
+FastEvent generates scripts so you don't need to create them. To allow this, open Roblox Studio and open an Experience. Then follow these steps:
 
 1. In the top left, open `Plugins`
 2. Then click on `Manage Plugins`

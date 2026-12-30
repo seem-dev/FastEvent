@@ -4,7 +4,7 @@
 
 * [What is FastEvent?](README.md)
 * [Installation](setup-and-quick-tutorial/installation.md)
-* [Quick Use](setup-and-quick-tutorial/quick-use.md)
+* [Quick Tutorial](setup-and-quick-tutorial/quick-tutorial.md)
 
 ## Questions & Help
 

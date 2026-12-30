@@ -1,6 +1,6 @@
 # How to edit an event
 
-Whenever you've accidentally set a wrong option, like typing the a wrong name, simply click on "New Event" and you can automatically create a change your options.&#x20;
+Whenever you've accidentally set a wrong option, like typing the wrong name, simply click on "New Event" and you can automatically change your options.&#x20;
 
 Example: Accidentally typing wrong name:
 

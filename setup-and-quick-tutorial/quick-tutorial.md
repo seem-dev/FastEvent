@@ -1,4 +1,4 @@
-# Quick Use
+# Quick Tutorial
 
 {% stepper %}
 {% step %}
@@ -10,7 +10,7 @@ On the top-bar of Roblox Studio, open the plugins-tab and then click on FastEven
 {% step %}
 ### Open FastEvent Dropdown
 
-Then open the dropdown "FastEvent".
+Open the dropdown "FastEvent".
 
 <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -26,7 +26,7 @@ After that, go ahead and click on "New Event" which will lead you through a simp
 {% step %}
 ### Set the target folder
 
-Afterwards you can set the relative folder (relative to `FastEvent` in ReplicatedStorage which is upserted automatically). In this case, I want the Event to be in `Events/Prehistoric`.
+Afterwards you can set the relative folder (relative to `FastEvent` in ReplicatedStorage which is upserted automatically). In this case, let's say we want the Event to be in `Events/Prehistoric`.
 
 <figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -46,7 +46,7 @@ You'll find the event relative to FastEvent in ReplicatedStorage whereever your 
 
 <figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
-You can now go ahead and always create Scripts. The scripts will be saved in your target service in the Dropdown Settings. You can always choose which to parent the scripts.
+You can now go ahead and always create Scripts. The scripts will be saved in your target service in the Dropdown Settings. You can always choose the service in which the scripts will be parented to.
 
 <figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
