@@ -1,5 +1,7 @@
 # What is FastEvent?
 
+Clean Documentation on: [**https://seembuilds.gitbook.io/fastevent**](https://seembuilds.gitbook.io/fastevent)
+
 ### Utility Plugin for Events
 
 FastEvent is a small Roblox Studio **Utility-Plugin developed by Seem** to make it faster creating **Events** instead of needing to create, move and script your Events manually by hand. FastEvent speeds this up.
